@@ -3,5 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="../UnitTestArsenchymba/UnitTestArsenchymba.vcxproj" />
   <Project Path="Practical_work_0.vcxproj" Id="dc26a338-1661-4269-975f-3f8e788a58e0" />
 </Solution>
